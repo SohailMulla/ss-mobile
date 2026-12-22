@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/banner.png" alt="SS Mobile" width="100%" />
+</div>
+
 # SS Mobile, Ulhasnagar
 
 A one-day shop sim. You stand behind the counter at SS Mobile. Six customers walk in,
@@ -5,6 +9,8 @@ eight phones are in stock, and the day's target is ₹10,000 profit without wrec
 
 The skill is not the profit counter. It is reading the customer: nobody wants "the best
 phone", they want the best phone **for them**, and they do not always say what that is.
+
+![A customer at the counter, phones laid out with their margins](assets/screenshot.png)
 
 ## Run it
 
